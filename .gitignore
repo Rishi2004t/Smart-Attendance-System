@@ -1,0 +1,15 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/ml_model/__pycache__/
+backend/ml_model/encodings.pkl
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
